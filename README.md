@@ -48,7 +48,7 @@ Estudante de Engenharia de Software (UNIVILLE), em transição de carreira para 
 - Migrations gerenciadas com Flyway
 - Deploy em produção na Railway e Vercel
 
-**Automação SAP GUI** — Suite de automação em Python para eliminar impressão manual de Notas Fiscais eletrônicas no ERP SAP, sem envolvimento de TI ou ABAP.
+**[Automação SAP GUI](https://github.com/italodavii/NF-e-SAP-GUI-Scripting)** — Suite de automação em Python para eliminar impressão manual de Notas Fiscais eletrônicas no ERP SAP, sem envolvimento de TI ou ABAP.
 `Python` `pywin32` `SAP GUI Scripting` `CustomTkinter`
 - Fase 1 (impressão sob demanda) em produção
 - Arquitetura em 5 fases cobrindo impressão em lote, classificação fiscal e geração de romaneio/etiquetas
