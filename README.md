@@ -42,7 +42,7 @@ Estudante de Engenharia de Software (UNIVILLE), em transição de carreira para 
 
 ### 🚀 Projetos em destaque
 
-**[Patudos](https://github.com/italodavii)** — Sistema de gestão para ONGs, atualmente single-tenant e em evolução para uma arquitetura multi-tenant reutilizável por qualquer organização.
+**[Patudos](https://github.com/italodavii/patudos-web)** — Sistema de gestão para ONGs, atualmente single-tenant e em evolução para uma arquitetura multi-tenant reutilizável por qualquer organização.
 `Spring Boot 4` `Java 21` `PostgreSQL` `Spring Modulith` `React` `Docker`
 - Multi-tenancy planejada via schema compartilhado com filtros Hibernate por `organizacao_id`
 - Migrations gerenciadas com Flyway
