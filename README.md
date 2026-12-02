@@ -9,7 +9,6 @@ Joinville, SC — Brasil
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:italosilva.me@gmail.com)
  
 </div>
----
  
 ### 🧭 Sobre mim
  
@@ -65,8 +64,10 @@ Estudante de Engenharia de Software (UNIVILLE), em transição de carreira para 
  
 ### 📚 Foco atual
  
+- 🤖 **Desenvolvimento com IA**: IA no planejamento, na revisão e na escrita de código, sem abrir mão de entender o que é construído
+- 🧩 **Agentes de IA**: como funcionam, uso de ferramentas e onde fazem sentido em processos reais
+- 📐 **Regras de negócio e modelagem de domínio**: regras na entidade, testadas sem framework e sem banco
 - 🏗️ **Arquitetura de software**: monólito modular, limites entre módulos e decisões documentadas
-- 🧪 **Testes automatizados** em camadas (domínio, integração e arquitetura)
 ---
  
 ### 📊 GitHub Stats
@@ -75,5 +76,3 @@ Estudante de Engenharia de Software (UNIVILLE), em transição de carreira para 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=italodavii&rank_icon=github&show_icons=true&include_all_commits=true&theme=github_dark)
  
 </div>
----
- 
